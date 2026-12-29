@@ -38,6 +38,12 @@ def _demo(as_json: bool) -> int:
 
 
 def main(argv: Optional[List[str]] = None) -> int:
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            try:
+                stream.reconfigure(encoding="utf-8", errors="replace")
+            except Exception:
+                pass
     parser = argparse.ArgumentParser(
         prog="osmanli-tarih",
         description="3 yonlu Osmanlica tarih cevirici (Hicri <-> Rumi <-> Miladi). Canli web: https://emanetarsiv.com/tarih/",

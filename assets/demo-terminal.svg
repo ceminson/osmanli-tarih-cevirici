@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" role="img" aria-label="osmanli-tarih-cevirici terminal demo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14110F"/>
+      <stop offset="100%" stop-color="#0B0908"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="390" rx="10" fill="url(#bg)" stroke="#2E2620" stroke-width="1.2"/>
+  <rect x="0" y="0" width="880" height="36" rx="10" fill="#1C1714"/>
+  <rect x="0" y="24" width="880" height="12" fill="#1C1714"/>
+  <circle cx="22" cy="18" r="5.5" fill="#B43426"/>
+  <circle cx="40" cy="18" r="5.5" fill="#6F5E4F"/>
+  <circle cx="58" cy="18" r="5.5" fill="#4B4036"/>
+  <text x="440" y="22" text-anchor="middle" fill="#B8AC9B" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12.5">osmanli-tarih-cevirici — Hijri &lt;-&gt; Rumi &lt;-&gt; Gregorian (0 dependencies)</text>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">
+    <text x="26" y="68" fill="#E07A6E">$</text>
+    <text x="44" y="68" fill="#F4EFE3">python3 -m osmanli_tarih_cevirici rumi 21 Kanunuevvel 1311</text>
+    <text x="44" y="92" fill="#9E9283">girdi       :</text><text x="156" y="92" fill="#F4EFE3">R. 21 Kanun-i Evvel (Aralik) 1311</text>
+    <text x="44" y="114" fill="#9E9283">miladi      :</text><text x="156" y="114" fill="#E8C987">2 Ocak 1896 Persembe (1896-01-02)</text>
+    <text x="44" y="136" fill="#9E9283">hicri       :</text><text x="156" y="136" fill="#CFC6B4">H. 16 Receb (B) 1313</text>
+    <text x="44" y="158" fill="#9E9283">not         :</text><text x="156" y="158" fill="#8C8072">1917 oncesi Julyen esasli Rumi takvim (+12/+13 gun farki)</text>
+
+    <line x1="26" y1="176" x2="854" y2="176" stroke="#28211C" stroke-width="1"/>
+
+    <text x="26" y="204" fill="#E07A6E">$</text>
+    <text x="44" y="204" fill="#F4EFE3">python3 -m osmanli_tarih_cevirici hicri gurre M 1246</text>
+    <text x="44" y="228" fill="#9E9283">girdi       :</text><text x="156" y="228" fill="#F4EFE3">H. Gurre (1) Muharrem (M) 1246</text>
+    <text x="44" y="250" fill="#9E9283">miladi      :</text><text x="156" y="250" fill="#E8C987">22 Haziran 1830 Sali (1830-06-22)</text>
+    <text x="44" y="272" fill="#9E9283">rumi        :</text><text x="156" y="272" fill="#8C8072">Uygulanmaz (Rumi takvim 13 Mart 1840 tarihinde basladi)</text>
+
+    <line x1="26" y1="290" x2="854" y2="290" stroke="#28211C" stroke-width="1"/>
+
+    <text x="26" y="318" fill="#E07A6E">$</text>
+    <text x="44" y="318" fill="#F4EFE3">python3 -m osmanli_tarih_cevirici rumi 1315</text>
+    <text x="44" y="342" fill="#9E9283">miladi      :</text><text x="156" y="342" fill="#E8C987">13 Mart 1899 Pazartesi — 13 Mart 1900 Sali</text>
+    <text x="44" y="366" fill="#9E9283">canli_web   :</text><text x="156" y="366" fill="#E07A6E">https://emanetarsiv.com/tarih/</text>
+  </g>
+</svg>

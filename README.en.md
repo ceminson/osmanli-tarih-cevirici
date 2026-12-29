@@ -1,13 +1,18 @@
 # osmanli-tarih-cevirici
 
+[![CI](https://github.com/ceminson/osmanli-tarih-cevirici/actions/workflows/ci.yml/badge.svg)](https://github.com/ceminson/osmanli-tarih-cevirici/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](pyproject.toml)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20(stdlib)-11151C.svg)](osmanli_tarih_cevirici/engine.py)
-[![Live Web Tool](https://img.shields.io/badge/Live%20Web-emanetarsiv.com%2Ftarih-B0180E.svg)](https://emanetarsiv.com/tarih/)
+[![Live Web Tool](https://img.shields.io/badge/Live%20Web-emanetarsiv.com%2Fen%2Fdate--converter-B0180E.svg)](https://emanetarsiv.com/en/date-converter/)
 
 **Zero-dependency 3-way Ottoman archival calendar converter (`Hijri` ↔ `Rumi / Mali` ↔ `Gregorian`).**
 
-> **Try online without installing:** **[emanetarsiv.com/tarih/](https://emanetarsiv.com/tarih/)** · **[Türkçe README](README.md)**
+> **Try online without installing:** **[emanetarsiv.com/en/date-converter/](https://emanetarsiv.com/en/date-converter/)** (EN) · **[Türkçe](https://emanetarsiv.com/tarih/)** · **[Deutsch](https://emanetarsiv.com/de/datum-umrechner/)** · **[Türkçe README](README.md)**
+
+<p align="center">
+  <img src="assets/demo-terminal.svg" alt="osmanli-tarih-cevirici CLI demo" width="880" />
+</p>
 
 ---
 
