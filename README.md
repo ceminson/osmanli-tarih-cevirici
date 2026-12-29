@@ -1,9 +1,9 @@
 # osmanli-tarih-cevirici
 
 [![CI](https://github.com/ceminson/osmanli-tarih-cevirici/actions/workflows/ci.yml/badge.svg)](https://github.com/ceminson/osmanli-tarih-cevirici/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](pyproject.toml)
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20(stdlib)-11151C.svg)](osmanli_tarih_cevirici/engine.py)
+[![License: MIT](https://img.shields.io/badge/License-MIT-211B16.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-54473D.svg)](pyproject.toml)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20(stdlib)-211B16.svg)](osmanli_tarih_cevirici/engine.py)
 [![Canli Web Araci](https://img.shields.io/badge/Canli%20Web-emanetarsiv.com%2Ftarih-B0180E.svg)](https://emanetarsiv.com/tarih/)
 
 **Sıfır bağımlılıklı, 3 yönlü Osmanlıca arşiv tarih çevirici (Hicri Kameri ↔ Rumi Mali ↔ Miladi Gregoryen).**
@@ -11,7 +11,11 @@
 > **Kurulum yapmadan tarayıcıda deneyin:** **[emanetarsiv.com/tarih/](https://emanetarsiv.com/tarih/)** (TR) · **[Date Converter](https://emanetarsiv.com/en/date-converter/)** (EN) · **[Datum-Umrechner](https://emanetarsiv.com/de/datum-umrechner/)** (DE) · **[English README](README.en.md)**
 
 <p align="center">
-  <img src="assets/demo-terminal.svg" alt="osmanli-tarih-cevirici CLI demo" width="880" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/demo-terminal-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/demo-terminal.svg" />
+    <img src="assets/demo-terminal.svg" alt="osmanli-tarih-cevirici CLI demo" width="880" />
+  </picture>
 </p>
 
 ---
